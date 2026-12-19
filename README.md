@@ -28,8 +28,6 @@ Python programming and data analytics.
 
 ## Tools
 - VS Code
-- Jupyter Notebook
-- GitHub
 
 ## Contact
-Email: your-email@example.com
+Email: your-atharv0310gmail.com
